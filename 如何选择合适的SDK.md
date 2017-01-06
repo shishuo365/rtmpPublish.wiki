@@ -3,6 +3,21 @@ Minimum Required SDK 是指您的应用所能支持的最低 Android 版本， �
 
 针对此项目，Minimum SDK的选择取决于[核心功能]()和安卓版本的市场分布，下面详细列出:  
 #### 核心功能
+* 前后置摄像头预览
+* 前后置摄像头预览动态切换
+* 横竖屏预览
+* 横竖屏预览动态切换
+* H.264硬件编码
+* H.264软件编码
+* AAC硬件编码
+* AAC软件编码
+* RTMP封装推送
+* 美颜
+* 录制MP4
+* 录制FLV
+* 录屏直播
+* 自定义滤镜
+
 
 #### 安卓版本的市场分布
 国际市场，[谷歌Google Play商店的统计数据](https://developer.android.com/about/dashboards/index.html#Platform)（截止于2016年8月1日）  
@@ -34,7 +49,8 @@ Version       | Codename           | API | Distribution
 国内市场，[阿里云友盟+的统计数据](http://www.umindex.com/)  
 友盟+官网升级，暂缺数据...
 
-选择 API 16 基本上可以覆盖市面上95%的机型；
+
+根据以上数据，选择 API 16 基本上可以覆盖市面上95%的机型；
 
 **参考:**  
 [什么是 API 级别？](https://developer.android.com/guide/topics/manifest/uses-sdk-element.html#ApiLevels)  

@@ -3,5 +3,5 @@
 3.新建项目  
 [4.核心功能](https://github.com/shishuo365/rtmpPublish/wiki/%E6%A0%B8%E5%BF%83%E5%8A%9F%E8%83%BD)  
 [5.功能模块](https://github.com/shishuo365/rtmpPublish/wiki/%E5%8A%9F%E8%83%BD%E6%A8%A1%E5%9D%97)  
-[6.项目清单]()  
+[6.应用清单](https://github.com/shishuo365/rtmpPublish/wiki/%E5%BA%94%E7%94%A8%E6%B8%85%E5%8D%95)  
 7.常见问题  

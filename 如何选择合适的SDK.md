@@ -5,8 +5,31 @@ Minimum Required SDK 是指您的应用所能支持的最低 Android 版本， �
 #### 核心功能
 * 前后置摄像头预览
 * 前后置摄像头预览动态切换
+
+Class                             | API | Deprecated since API
+----------------------------------|-----|----------------------
+android.hardware.Camera           | 1   | 21
+android.hardware.camera2          | 21  |
+android.view.SurfaceView          | 1   |
+android.view.SurfaceHolder        | 1   |
+android.graphics.ImageFormat      | 8   |
+
 * 横竖屏预览
 * 横竖屏预览动态切换
+
+Class                             | API | Deprecated since API
+----------------------------------|-----|----------------------
+android.content.pm.ActivityInfo   | 1   |
+
+* 麦克风录制
+
+Class                             | API | Deprecated since API
+----------------------------------|-----|----------------------
+android.media.AudioRecord         | 3   |
+android.media.AudioFormat         | 3   |
+android.media.MediaRecorder.AudioSource | 1 |
+java.nio.ByteBuffer               | 1   |
+
 * H.264硬件编码
 * H.264软件编码
 * AAC硬件编码
@@ -14,6 +37,11 @@ Minimum Required SDK 是指您的应用所能支持的最低 Android 版本， �
 * RTMP封装推送
 * 自动对焦
 * 手动对焦
+
+Class                             | API | Deprecated since API
+----------------------------------|-----|----------------------
+android.hardware.Camera.AutoFocusMoveCallback | 16 |
+
 * 美颜
 * 录制MP4
 * 录制FLV

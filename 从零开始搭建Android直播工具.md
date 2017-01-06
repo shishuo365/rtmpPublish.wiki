@@ -5,4 +5,6 @@ Android SDK: Android 7.0 (API 24)
 Android NDK: Android ndk-r13  
 
 ## 新建项目工程
-新建项目工程  
+[新建项目工程](https://github.com/shishuo365/rtmpPublish/wiki/%E6%96%B0%E5%BB%BA%E9%A1%B9%E7%9B%AE%E5%B7%A5%E7%A8%8B)  
+
+## 核心功能

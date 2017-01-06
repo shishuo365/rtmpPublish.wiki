@@ -9,6 +9,8 @@ Minimum Required SDK 是指您的应用所能支持的最低 Android 版本， �
 Class                             | API | Deprecated since API
 ----------------------------------|-----|----------------------
 android.hardware.Camera           | 1   | 21
+android.hardware.Camera.open      | 9   |
+android.hardware.Camera.setDisplayOrientation | 8   |
 android.hardware.camera2          | 21  |
 android.view.SurfaceView          | 1   |
 android.view.SurfaceHolder        | 1   |

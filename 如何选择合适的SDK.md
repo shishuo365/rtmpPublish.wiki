@@ -12,6 +12,8 @@ Minimum Required SDK 是指您的应用所能支持的最低 Android 版本， �
 * AAC硬件编码
 * AAC软件编码
 * RTMP封装推送
+* 自动对焦
+* 手动对焦
 * 美颜
 * 录制MP4
 * 录制FLV
